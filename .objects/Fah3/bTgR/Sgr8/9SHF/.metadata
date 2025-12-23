@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Extract Table Data",
+  "Type": "Element",
+  "TaxonomyType": "Listbox",
+  "Id": "9SHFkc9a80CxNRLFUz4xrQ",
+  "Reference": "3hd70ayK2kaPfm5Ibq3RCQ/9SHFkc9a80CxNRLFUz4xrQ",
+  "ParentRef": "3hd70ayK2kaPfm5Ibq3RCQ/Sgr8a02nwkmUCq0RfQnrrA",
+  "Created": "2024-06-30T12:57:07.6835602Z",
+  "Updated": "2024-06-30T13:11:23.2522773Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.10.3.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=24.10.3.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

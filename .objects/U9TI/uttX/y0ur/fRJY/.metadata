@@ -1,0 +1,13 @@
+﻿{
+  "Name": "A https://www.linkedin.…",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "fRJYp7v9H0GzMPa7XT8B-g",
+  "Reference": "3hd70ayK2kaPfm5Ibq3RCQ/fRJYp7v9H0GzMPa7XT8B-g",
+  "ParentRef": "3hd70ayK2kaPfm5Ibq3RCQ/y0urzVMWh0CyOAVGJveWVg",
+  "Created": "2024-11-13T06:51:36.7894071Z",
+  "Updated": "2024-11-13T06:51:36.7894071Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

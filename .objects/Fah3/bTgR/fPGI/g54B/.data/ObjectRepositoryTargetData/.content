@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="tACIV1BNika4eyPxoU8bag" Reference="3hd70ayK2kaPfm5Ibq3RCQ/g54BJL9VM0W2AEYQda_78Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="https://www.linkedin.com/search/results/all/?keywords=Priyanka%20M&amp;origin=GLOBAL_SEARCH_HEADER&amp;sid=Ea*" CVScreenId="210fde5a-cc27-4f0c-a323-557f323385ac" CvElementArea="1433, 985, 67, 31" CvTextArea="1447, 992, 37, 15" CvTextArgument="Send" CvType="Button" DesignTimeRectangle="1436, 987, 63, 27" DesignTimeScaleFactor="1.125" ElementType="Button" FullSelectorArgument="&lt;webctrl tag='BUTTON' type='submit' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='BUTTON' type='submit' class='msg-form__send-button artdeco-button artdeco-button--1' aaname='           Send       ' check:text='Send' /&gt;" Guid="98adb58c-ab0f-4df5-8955-c8a4de166c6f" ScopeSelectorArgument="&lt;html app='chrome.exe' /&gt;" SearchSteps="Selector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="9bd63a2f6e2519483f91be1b9de4527c.png" xmlns="">0Tssjd-54V0ygkLuz_uyYRA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

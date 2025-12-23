@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Me",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "kMN08BpdQ025_ImgK_AnCA",
+  "Reference": "3hd70ayK2kaPfm5Ibq3RCQ/kMN08BpdQ025_ImgK_AnCA",
+  "ParentRef": "3hd70ayK2kaPfm5Ibq3RCQ/y0urzVMWh0CyOAVGJveWVg",
+  "Created": "2024-11-13T06:51:36.6638982Z",
+  "Updated": "2024-11-13T06:51:36.6638982Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

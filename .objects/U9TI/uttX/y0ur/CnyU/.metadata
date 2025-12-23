@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Manisha Singh",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "CnyUOFY7-0OgVdHpoIE5Tw",
+  "Reference": "3hd70ayK2kaPfm5Ibq3RCQ/CnyUOFY7-0OgVdHpoIE5Tw",
+  "ParentRef": "3hd70ayK2kaPfm5Ibq3RCQ/y0urzVMWh0CyOAVGJveWVg",
+  "Created": "2024-11-13T06:51:38.5158609Z",
+  "Updated": "2024-11-13T06:51:38.5158609Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

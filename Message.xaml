@@ -1,0 +1,495 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Message" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="Message_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:ue="clr-namespace:UiPath.Excel;assembly=UiPath.Excel.Activities" xmlns:ueab="clr-namespace:UiPath.Excel.Activities.Business;assembly=UiPath.Excel.Activities" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Excel</x:String>
+      <x:String>UiPath.Excel.Activities.Business</x:String>
+      <x:String>UiPath.Excel.Model</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>UiPath.Shared.Activities.Utils</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Files.Enums</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Files.Models</x:String>
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Excel.Enums</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Excel.Models</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Excel</x:String>
+      <x:String>UiPath.Shared.Activities.ConnectionService.Contracts</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities.Contracts</x:String>
+      <x:String>UiPath.MicrosoftOffice365.Activities</x:String>
+      <x:String>UiPath.Shared.Activities.Business</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.MicrosoftOffice365.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
+      <AssemblyReference>UiPath.MicrosoftOffice365</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Message" sap:VirtualizedContainerService.HintSize="1097.6,4356.8" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Chrome Manage Follows  LinkedIn" sap:VirtualizedContainerService.HintSize="1097.6,4333.6" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" ScopeGuid="760ef95f-643a-4f10-9b42-efbb44f35180" Version="V2">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="1064,4093.6" sap2010:WorkflowViewState.IdRef="Sequence_3">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <ueab:ExcelProcessScopeX DisplayAlerts="{x:Null}" ExistingProcessAction="{x:Null}" FileConflictResolution="{x:Null}" LaunchMethod="{x:Null}" LaunchTimeout="{x:Null}" MacroSettings="{x:Null}" ProcessMode="{x:Null}" ShowExcelWindow="{x:Null}" DisplayName="Excel Process Scope" sap:VirtualizedContainerService.HintSize="1030.4,4032" sap2010:WorkflowViewState.IdRef="ExcelProcessScopeX_1">
+              <ueab:ExcelProcessScopeX.Body>
+                <ActivityAction x:TypeArguments="ui:IExcelProcess">
+                  <ActivityAction.Argument>
+                    <DelegateInArgument x:TypeArguments="ui:IExcelProcess" Name="ExcelProcessScopeTag" />
+                  </ActivityAction.Argument>
+                  <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="996.8,3920.8" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <ueab:ExcelApplicationCard Password="{x:Null}" ReadFormatting="{x:Null}" SensitivityLabel="{x:Null}" CreateNewFile="False" DisplayName="Use Excel File" sap:VirtualizedContainerService.HintSize="963.2,3860.8" sap2010:WorkflowViewState.IdRef="ExcelApplicationCard_1" ResizeWindow="None" SensitivityOperation="None" WorkbookPath="D:\GAme\LinkedIn.xlsx">
+                      <ueab:ExcelApplicationCard.Body>
+                        <ActivityAction x:TypeArguments="ue:IWorkbookQuickHandle">
+                          <ActivityAction.Argument>
+                            <DelegateInArgument x:TypeArguments="ue:IWorkbookQuickHandle" Name="Excel" />
+                          </ActivityAction.Argument>
+                          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="929.6,3568" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                            <Sequence.Variables>
+                              <Variable x:TypeArguments="sd:DataTable" Name="ReadRange" />
+                            </Sequence.Variables>
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                            <ueab:ExcelForEachRowX DisplayName="For Each Excel Row" EmptyRowBehavior="Stop" HasHeaders="True" sap:VirtualizedContainerService.HintSize="896,3508" sap2010:WorkflowViewState.IdRef="ExcelForEachRowX_2" Range="[Excel.Sheet(&quot;LinkedIn&quot;)]" SaveAfterEachRow="True">
+                              <ueab:ExcelForEachRowX.Body>
+                                <ActivityAction x:TypeArguments="ue:CurrentRowQuickHandle, x:Int32">
+                                  <ActivityAction.Argument1>
+                                    <DelegateInArgument x:TypeArguments="ue:CurrentRowQuickHandle" Name="CurrentRow" />
+                                  </ActivityAction.Argument1>
+                                  <ActivityAction.Argument2>
+                                    <DelegateInArgument x:TypeArguments="x:Int32" Name="CurrentIndex" />
+                                  </ActivityAction.Argument2>
+                                  <Sequence sap:VirtualizedContainerService.HintSize="862.4,3292" sap2010:WorkflowViewState.IdRef="Sequence_11">
+                                    <sap:WorkflowViewStateService.ViewState>
+                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                      </scg:Dictionary>
+                                    </sap:WorkflowViewStateService.ViewState>
+                                    <If Condition="[CurrentRow.ByField(&quot;Status&quot;).StringValue &lt;&gt; &quot;Completed&quot;]" sap:VirtualizedContainerService.HintSize="828.8,3232" sap2010:WorkflowViewState.IdRef="If_2">
+                                      <If.Then>
+                                        <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="827.2,3012.8" sap2010:WorkflowViewState.IdRef="Sequence_12">
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="793.6,2952.8" sap2010:WorkflowViewState.IdRef="Sequence_7">
+                                            <Sequence.Variables>
+                                              <Variable x:TypeArguments="x:String" Name="Name" />
+                                              <Variable x:TypeArguments="x:Boolean" Name="NameExist" />
+                                              <Variable x:TypeArguments="x:Boolean" Name="RoleExist" />
+                                              <Variable x:TypeArguments="x:String" Name="Description" />
+                                            </Sequence.Variables>
+                                            <sap:WorkflowViewStateService.ViewState>
+                                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                              </scg:Dictionary>
+                                            </sap:WorkflowViewStateService.ViewState>
+                                            <Assign sap:VirtualizedContainerService.HintSize="760,113.6" sap2010:WorkflowViewState.IdRef="Assign_1">
+                                              <Assign.To>
+                                                <OutArgument x:TypeArguments="x:String">[Name]</OutArgument>
+                                              </Assign.To>
+                                              <Assign.Value>
+                                                <InArgument x:TypeArguments="x:String">[CurrentRow("Name").ToString]</InArgument>
+                                              </Assign.Value>
+                                            </Assign>
+                                            <Assign sap:VirtualizedContainerService.HintSize="760,113.6" sap2010:WorkflowViewState.IdRef="Assign_2">
+                                              <Assign.To>
+                                                <OutArgument x:TypeArguments="x:String">[Description]</OutArgument>
+                                              </Assign.To>
+                                              <Assign.Value>
+                                                <InArgument x:TypeArguments="x:String">[CurrentRow("Description").ToString]</InArgument>
+                                              </Assign.Value>
+                                            </Assign>
+                                            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into name" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="760,286.4" sap2010:WorkflowViewState.IdRef="NTypeInto_1" ScopeIdentifier="760ef95f-643a-4f10-9b42-efbb44f35180" Text="[Name+ &quot;[k(Enter)]&quot;]" Version="V3">
+                                              <uix:NTypeInto.Target>
+                                                <uix:TargetAnchorable BrowserURL="https://www.linkedin.com/mynetwork/network-manager/people-follow/followers/" CVScreenId="c3a21b0f-b7a3-41bd-a53b-e6c1f8c0cf12" CvTextArea="362, 249, 55, 17" CvTextArgument="Search" CvType="Text" DesignTimeRectangle="315, 236, 350, 43" DesignTimeScaleFactor="1.25" ElementType="InputBox" FullSelectorArgument="&lt;webctrl tag='INPUT' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='INPUT' type='text' class='search-global-typeahead__input &amp;#xA;            search-global-typeahead__input--ellipsis&amp;#xA;            ' placeholder='Search' aaname='' /&gt;" Guid="8a493c16-8c6d-45b5-aa92-b1f2e0a05d41" InformativeScreenshot="8b017a62d43439d9d7276466e04fef58.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Manage Follows | LinkedIn' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+                                                  <uix:TargetAnchorable.Anchors>
+                                                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                      <uix:Target CVScreenId="c3a21b0f-b7a3-41bd-a53b-e6c1f8c0cf12" CvElementArea="259, 232, 48, 48" CvTextArea="266, 240, 33, 33" CvType="Icon" DesignTimeRectangle="259, 232, 51, 51" ElementType="Icon" FullSelectorArgument="&lt;webctrl parentid='global-nav' tag='svg' /&gt;" FuzzySelectorArgument="&lt;webctrl parentid='global-nav' tag='svg' type='' class='mercado-match' aaname='            ' /&gt;" Guid="86ffc30c-5776-4d39-9c80-808714b272cb" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAADcAAAA3CAYAAACo29JGAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAM/SURBVGhD7ZnpS1RRGMb9O4ySEiLogxBUlpnSQgtZVkZhi5Zpi4YhIu6ZuVWIuY2maWahaeE2bn2qqKCiRfui1qipCc5fceIZuDH3znMmrsw4d67z4QfCPO/L+/Mezz1zDApeu16YlaDgdRuEWQlaExIqzEpAzl9ZvXL7Dx4RVdW1wjo4LIZHRg3D0PCIaG5pFRcvp9C5FaRyh2Jihd1uNzz5hUV0fiCVa2x6RJsZjY+fPtP5gVSup7ePNjMac3PzdH4glRuwDtFmRuPP4iKdH6xOub4BK20GZmd/i9LyuyL+XIKIP5/o+BnLg2VXAjY/0C1nm54WW8N3ueS379wtZmZmaY230c6ioFvO3dZbVFxCa7wNmwXoljtz9gLNA7xUWY23YbMA3RtKwqVkmgdJKddojTfx6IZyp7Sc5kFpxT1a423YLEC3HDh6PM4lHxG1x2c7pnYWhWXJASzb+5VVorikTFRWVYv5hQWaWwnY/ED335zRCJxQtJharrd/gDYbGX0ljp04Rflls6myJWUVNFdvafyXef3mrePln5iU7Pgs7nS844uoc5//weYHujeUjs4umgcTE5OqbFLyVZrLySt0nE9xLmWfg02bw8SDmjpVPxmsHuhelh3Pu2keTE39VGXxUme5zKxssffAYfqZlvSMTFVPLR59iXviyemlrf2Zqq8WVgP8Qm5HZLSqrxZWA3wql5aeIR4/eSpevOyRLmGF8fEfqt7OsDzwmdzD5hZVFqTeuEmzoLOr2yWvwPJAKtdvHaSN3MlNTk6psrKnEbZlmyqn8OXrN5oHNXUWWgNYHkjlvLlb4rLXOaewtGQXIaEbaQ2uMliN4XbLmNiTqpwz4RFRtAYHdJYHLA988uTcyUVG76M1MjmPni19JSe7nzGF3K3bJpYrKCqmeVPI4UqR5U0hl5tfSPMBOS1Gk8vOLaB5U8hl5eTR/LLkZGdL/CcTL1SG9t4SvwiWc3eNUFvfQGtk1x6AzQ90Pzmj4dFlaTSWJeduGRgNNj+QyrW2tdNGRuP72BidH0jlrlxPo82MhqWxic4PpHIA94vv3n+gTX0NnlidpcFxv8lmB27l/J2AnL8SkPNXTCwXKv4CBvfeWgyVpJ4AAAAASUVORK5CYII=" SearchSteps="FuzzySelector, CV" />
+                                                    </scg:List>
+                                                  </uix:TargetAnchorable.Anchors>
+                                                </uix:TargetAnchorable>
+                                              </uix:NTypeInto.Target>
+                                              <uix:NTypeInto.VerifyOptions>
+                                                <uix:VerifyExecutionTypeIntoOptions DisplayName="Input 'INPUT'" Mode="Appears">
+                                                  <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                                    <InArgument x:TypeArguments="x:Boolean" />
+                                                  </uix:VerifyExecutionTypeIntoOptions.Retry>
+                                                  <uix:VerifyExecutionTypeIntoOptions.Target>
+                                                    <uix:TargetAnchorable BrowserURL="https://www.linkedin.com/mynetwork/network-manager/people-follow/followers/" CVScreenId="e14cbf02-89f6-47ab-8104-b2e3942c373c" CvTextArea="362, 249, 55, 17" CvTextArgument="Search" CvType="Text" DesignTimeRectangle="315, 236, 350, 43" DesignTimeScaleFactor="1.25" ElementType="InputBox" FullSelectorArgument="&lt;webctrl tag='INPUT' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='INPUT' type='text' class='search-global-typeahead__input &amp;#xA;            search-global-typeahead__input--ellipsis&amp;#xA;            ' placeholder='Search' aaname='' /&gt;" Guid="4edc6c01-7a4a-44d8-a93f-a86ee1f8869d" InformativeScreenshot="13ad999eafd6a791716a4c683ce6f15f.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Manage Follows | LinkedIn' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+                                                      <uix:TargetAnchorable.Anchors>
+                                                        <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                          <uix:Target CVScreenId="e14cbf02-89f6-47ab-8104-b2e3942c373c" CvElementArea="259, 232, 48, 48" CvTextArea="266, 240, 33, 33" CvType="Icon" DesignTimeRectangle="263, 236, 43, 43" ElementType="Icon" FullSelectorArgument="&lt;webctrl parentid='global-nav' tag='path' /&gt;" FuzzySelectorArgument="&lt;webctrl parentid='global-nav' tag='path' type='' class='' aaname='' /&gt;" Guid="6f4026f7-9e9a-4220-8b74-7f5012f41549" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAC8AAAAvCAYAAABzJ5OsAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAL9SURBVGhD7ZlbTxNBGIb9H15w0cSYeEFioqKIEA/xEFFUjKYeQGvxhMEQQjjWWltADalAKRUEEQ0IGg4ttHClRk3UeABvaLVQAUnorxjzbTKbzu63XZq421nCxZM02eebfTud3Tl0w8YMEzEqayf8gUNHibuljQTGgyQYmuSGiWCIdHX3kEtXSvDwh/MLSDwe5546m10e3tf5BJV549PnL/LwwyOjqMwbCwuL8vD+wAQq88bf5eU1Fn7UH0BlIBb7Q1yN94n5fBExXygWPsPPh7l6sOrw0bk5si1rt1hA2bFrD5mfj6E1WkMzqIZPfDVJsTucaI3W0Purhj977qIoS4FJA6vRGnp/1Qe26LJVlKVYSq6jNVqS0gN7z9UoylJcTQ/QGq2h91cNDxw7USgWULJz96btjUMzrCo8AMPqYbObOJwNpNndQhaXllBPD2Th12dYHVh74UfG/Kgcmpwix0+eRvkdjTKus6EJ9dq9PtF58/adMLkVW6zCtcIzZmGjkdiOGrLwSg9s/8CgKEuZnQ0zrsV6DfWqa23C+gjWRdh1YPOWTPKo1cO0pwStUR02/S+HRFlKJPKLcWHSwryKyiqy7+AR9JqUsvIKpk0pKU1S/6PnU6W37wXTrhTqcRl+Z04e064U6ukavrSsnDx99py8ej2sOMQoMzM/mbYToY5u4R93dTMucPPWbdQFBgaHZD6FOmL4scA4KiYLHw5HGFepNzO3bmc8ytdv31EfaPV40RqAOmJ4Ld82cJiV6FFWVuIkw7QJrYGtJlaj+9smv+AU4yWSlZ2L1sACEPMB6ujS88nC5+TtR2uUwqe0tklXeKX9sSHC37lr4PD1dgfqGyI8HLlgviHC19TZUH89PKBl+KqaetQ3RPjK6lrUR8MrrW3gnwiYMDCk5zbwRTEv2Tavrb0DrVHalgKy8Eo9zxspDRveQMMn+5l4Qxa+p7cPFXnjx/S0PPzVG6WozBteX6c8PADnK+8/fESL0g30uMfbIZzvoOGNhoHDm8g/01KKlifUZGUAAAAASUVORK5CYII=" SearchSteps="FuzzySelector, CV" />
+                                                        </scg:List>
+                                                      </uix:TargetAnchorable.Anchors>
+                                                    </uix:TargetAnchorable>
+                                                  </uix:VerifyExecutionTypeIntoOptions.Target>
+                                                  <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                                    <InArgument x:TypeArguments="x:Double" />
+                                                  </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                                </uix:VerifyExecutionTypeIntoOptions>
+                                              </uix:NTypeInto.VerifyOptions>
+                                            </uix:NTypeInto>
+                                            <ui:UiElementExists DisplayName="Element Exists - Name" Exists="[NameExist]" sap:VirtualizedContainerService.HintSize="760,139.2" sap2010:WorkflowViewState.IdRef="UiElementExists_1">
+                                              <ui:UiElementExists.Target>
+                                                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="00c977fc-e113-4437-802c-47448834ed1e" InformativeScreenshot="c84c43c9096cf68d501826a6cb1000cb" Selector="[string.Format(&quot;&lt;webctrl aaname='{0}' tag='SPAN' /&gt;&quot;, Name)]">
+                                                  <ui:Target.TimeoutMS>
+                                                    <InArgument x:TypeArguments="x:Int32" />
+                                                  </ui:Target.TimeoutMS>
+                                                  <ui:Target.WaitForReady>
+                                                    <InArgument x:TypeArguments="ui:WaitForReady" />
+                                                  </ui:Target.WaitForReady>
+                                                </ui:Target>
+                                              </ui:UiElementExists.Target>
+                                            </ui:UiElementExists>
+                                            <ui:UiElementExists DisplayName="Element Exists - Role" Exists="[RoleExist]" sap:VirtualizedContainerService.HintSize="760,139.2" sap2010:WorkflowViewState.IdRef="UiElementExists_2">
+                                              <ui:UiElementExists.Target>
+                                                <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="00c977fc-e113-4437-802c-47448834ed1e" InformativeScreenshot="5c5d09d851a885e56b3ed14f525f79a5" Selector="[string.Format(&quot;&lt;html app='chrome.exe' /&gt;&lt;webctrl isleaf='1' tag='DIV' visibleinnertext='{0}' /&gt;&quot;, Description)]">
+                                                  <ui:Target.TimeoutMS>
+                                                    <InArgument x:TypeArguments="x:Int32" />
+                                                  </ui:Target.TimeoutMS>
+                                                  <ui:Target.WaitForReady>
+                                                    <InArgument x:TypeArguments="ui:WaitForReady" />
+                                                  </ui:Target.WaitForReady>
+                                                </ui:Target>
+                                              </ui:UiElementExists.Target>
+                                            </ui:UiElementExists>
+                                            <If Condition="[NameExist And RoleExist]" sap:VirtualizedContainerService.HintSize="760,1738.4" sap2010:WorkflowViewState.IdRef="If_1">
+                                              <sap:WorkflowViewStateService.ViewState>
+                                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                </scg:Dictionary>
+                                              </sap:WorkflowViewStateService.ViewState>
+                                              <If.Then>
+                                                <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="758.4,1510.4" sap2010:WorkflowViewState.IdRef="Sequence_8">
+                                                  <sap:WorkflowViewStateService.ViewState>
+                                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                    </scg:Dictionary>
+                                                  </sap:WorkflowViewStateService.ViewState>
+                                                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Message'" sap:VirtualizedContainerService.HintSize="724.8,225.6" sap2010:WorkflowViewState.IdRef="NClick_1" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="760ef95f-643a-4f10-9b42-efbb44f35180" Version="V3">
+                                                    <uix:NClick.Target>
+                                                      <uix:TargetAnchorable BrowserURL="https://www.linkedin.com/search/results/all/?keywords=Mohamed%20Timor&amp;origin=GLOBAL_SEARCH_HEADER&amp;sid=X9z" CVScreenId="659ebf94-984a-4e4a-8537-ca3b12ab689d" CvElementArea="732, 501, 132, 41" CvTextArea="771, 514, 73, 20" CvTextArgument="Message" CvType="Button" DesignTimeRectangle="735, 505, 127, 36" DesignTimeScaleFactor="1.125" ElementType="Button" FullSelectorArgument="&lt;webctrl tag='BUTTON' visibleinnertext='Message' idx='1' /&gt;" FuzzySelectorArgument="&lt;webctrl tag='BUTTON' visibleinnertext='Message' type='' class='artdeco-button artdeco-button--2 artdeco-button--primary ember-view full-width' aaname='                           Message ' check:text='Message' /&gt;" Guid="4f9fb385-68d9-403b-9d6e-a3ee0ff7d665" InformativeScreenshot="e7ed7efe6fecb5374c4ac01e7623e1e5.png" ScopeSelectorArgument="&lt;html app='chrome.exe' /&gt;" SearchSteps="Selector, CV" Version="V4" Visibility="Interactive">
+                                                        <uix:TargetAnchorable.Anchors>
+                                                          <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                            <uix:Target CVScreenId="659ebf94-984a-4e4a-8537-ca3b12ab689d" CvElementArea="732, 501, 132, 41" CvTextArea="771, 514, 73, 20" CvTextArgument="Message" CvType="Button" DesignTimeRectangle="773, 511, 71, 23" ElementType="Text" FullSelectorArgument="&lt;webctrl parentid='ember247' tag='SPAN' /&gt;" FuzzySelectorArgument="&lt;webctrl parentid='ember247' tag='SPAN' type='' class='artdeco-button__text' aaname='     Message ' check:innerText='Message' /&gt;" Guid="608bd483-53b5-4673-a0e0-cd9179f4dd0a" SearchSteps="FuzzySelector, CV" />
+                                                          </scg:List>
+                                                        </uix:TargetAnchorable.Anchors>
+                                                      </uix:TargetAnchorable>
+                                                    </uix:NClick.Target>
+                                                    <uix:NClick.VerifyOptions>
+                                                      <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                                                        <uix:VerifyExecutionOptions.Retry>
+                                                          <InArgument x:TypeArguments="x:Boolean" />
+                                                        </uix:VerifyExecutionOptions.Retry>
+                                                        <uix:VerifyExecutionOptions.Timeout>
+                                                          <InArgument x:TypeArguments="x:Double" />
+                                                        </uix:VerifyExecutionOptions.Timeout>
+                                                      </uix:VerifyExecutionOptions>
+                                                    </uix:NClick.VerifyOptions>
+                                                  </uix:NClick>
+                                                  <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Double" DisplayName="Type Into 'Name" sap:VirtualizedContainerService.HintSize="724.8,250.4" sap2010:WorkflowViewState.IdRef="NTypeInto_2" ScopeIdentifier="760ef95f-643a-4f10-9b42-efbb44f35180" Text="[&quot;Hi &quot; &amp; Name &amp; &quot;,&quot; &amp; Environment.NewLine &amp; Environment.NewLine &amp; &quot; I’m currently exploring New opportunities In the Robotic Process Automation (RPA) field And would truly appreciate your support Or guidance.&quot; &amp; Environment.NewLine &amp; Environment.NewLine &amp; &quot;With nearly 3 years Of hands-On experience In UiPath, And Power Automate, I’ve worked On automating complex business processes across healthcare. My expertise includes attended/unattended bot development, ReFramework, OCR, API integration, And custom library creation. I’m also experienced In Agile delivery, Jira, And test management, consistently helping teams optimize processes, reduce errors, And boost ROI.&quot; &amp; Environment.NewLine &amp; Environment.NewLine &amp; &quot;If you know Of any suitable openings within your company Or network, I’d be grateful For a referral Or connection. I’d be happy To share my Resume, project portfolio, Or any other details you may need.&quot; &amp; Environment.NewLine &amp; Environment.NewLine &amp; &quot;Thank you so much For your time And consideration — I truly appreciate your help.&quot; &amp; Environment.NewLine &amp; Environment.NewLine &amp; &quot;Warm regards,&quot; &amp; Environment.NewLine &amp; &quot;Sayed Tabrez&quot;]" Version="V3">
+                                                    <uix:NTypeInto.EmptyFieldMode>
+                                                      <InArgument x:TypeArguments="uix:NEmptyFieldMode">
+                                                        <Literal x:TypeArguments="uix:NEmptyFieldMode" sap2010:WorkflowViewState.IdRef="Literal`1_1" Value="MultiLine" />
+                                                      </InArgument>
+                                                    </uix:NTypeInto.EmptyFieldMode>
+                                                    <uix:NTypeInto.Target>
+                                                      <uix:TargetAnchorable BrowserURL="https://www.linkedin.com/search/results/all/?keywords=Pradeep%20Wani&amp;origin=GLOBAL_SEARCH_HEADER&amp;sid=ltZ" DesignTimeRectangle="1008, 545, 495, 411" DesignTimeScaleFactor="1.125" ElementType="InputBox" FullSelectorArgument="&lt;webctrl aria-label='Write a message…' aria-role='textbox' tag='DIV' /&gt;" FuzzySelectorArgument="&lt;webctrl aria-label='Write a message…' aria-role='textbox' tag='DIV' type='' class='msg-form__contenteditable t-14 t-black--light t-normal flex-grow-1 full-height notranslate&amp;#xA;          &amp;#xA;          &amp;#xA;          ' aaname='' /&gt;" Guid="c9feabac-3aea-440a-a0bd-3186e0034781" ImageBase64="" InformativeScreenshot="4734c5e5acc9934a2139d19435f79c19.png" ScopeSelectorArgument="&lt;html app='chrome.exe' /&gt;" SearchSteps="Selector" Version="V4" Visibility="Interactive" />
+                                                    </uix:NTypeInto.Target>
+                                                    <sap:WorkflowViewStateService.ViewState>
+                                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                      </scg:Dictionary>
+                                                    </sap:WorkflowViewStateService.ViewState>
+                                                  </uix:NTypeInto>
+                                                  <ui:CommentOut DisplayName="Comment Out" sap:VirtualizedContainerService.HintSize="724.8,56.8" sap2010:WorkflowViewState.IdRef="CommentOut_1">
+                                                    <ui:CommentOut.Body>
+                                                      <Sequence DisplayName="Ignored Activities" sap:VirtualizedContainerService.HintSize="449.6,220.8" sap2010:WorkflowViewState.IdRef="Sequence_14">
+                                                        <sap:WorkflowViewStateService.ViewState>
+                                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                          </scg:Dictionary>
+                                                        </sap:WorkflowViewStateService.ViewState>
+                                                        <uix:NSetText DisplayName="Set Text 'Hi Rutuja,It's'" sap:VirtualizedContainerService.HintSize="416,84.8" sap2010:WorkflowViewState.IdRef="NSetText_1" ScopeIdentifier="760ef95f-643a-4f10-9b42-efbb44f35180" Text="[&quot;Hi &quot;+ Name +&quot;,&quot;+ Environment.NewLine + Environment.NewLine + &#xA;&quot;I hope you're doing well and staying healthy. I'm actively exploring new opportunities in the Robotic Process Automation (RPA) field.&quot; + Environment.NewLine + Environment.NewLine + &#xA;&quot;I have nearly 2 years of experience, having worked on various automation projects, I've developed a strong passion for RPA. I am kindly requesting your support by providing a LinkedIn referral.&quot; + Environment.NewLine + Environment.NewLine + &#xA;&quot;I understand your time is valuable, and I truly appreciate your consideration of my request. If you have any questions or need more information, please feel free to reach out. I am happy to provide further details.&quot; + Environment.NewLine + Environment.NewLine + &#xA;&quot;Thank you in advance for your support, and I look forward to talking with you about this.&quot; + Environment.NewLine + Environment.NewLine + &#xA;&quot;Best regards,&quot; + Environment.NewLine + &#xA;&quot;Sayed Tabrez&quot;]" Version="V3">
+                                                          <uix:NSetText.Target>
+                                                            <uix:TargetAnchorable BrowserURL="https://www.linkedin.com/in/rutujatak/" DesignTimeRectangle="747, 568, 495, 388" DesignTimeScaleFactor="1.125" ElementType="InputBox" FullSelectorArgument="&lt;webctrl aria-role='textbox' parentid='msg-form-ember484' tag='DIV' /&gt;" FuzzySelectorArgument="&lt;webctrl aria-role='textbox' parentid='msg-form-ember484' tag='DIV' type='' class='msg-form__contenteditable t-14 t-black--light t-normal flex-grow-1 full-height notranslate&amp;#xA;          &amp;#xA;          &amp;#xA;          ' aaname='' /&gt;" Guid="a1eaf093-2e28-4a36-b5c3-f9ac5c7a3b66" InformativeScreenshot="f71c8bc0ac6afbe8a1106e33ec80dd3a.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Rutuja Tak | LinkedIn' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive" />
+                                                          </uix:NSetText.Target>
+                                                          <sap:WorkflowViewStateService.ViewState>
+                                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                            </scg:Dictionary>
+                                                          </sap:WorkflowViewStateService.ViewState>
+                                                        </uix:NSetText>
+                                                        <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:00" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="416,76" sap2010:WorkflowViewState.IdRef="MessageBox_1" Text="[&quot;Hi &quot;+ Name +&quot;,&quot;+ Environment.NewLine + Environment.NewLine + &#xA;&quot;I hope you're doing well and staying healthy. I'm actively exploring new opportunities in the Robotic Process Automation (RPA) field.&quot; + Environment.NewLine + Environment.NewLine + &#xA;&quot;I got 2.3 years of experience, having worked on various automation projects, I've developed a strong passion for RPA. I am kindly requesting your support by providing a LinkedIn referral.&quot; + Environment.NewLine + Environment.NewLine + &#xA;&quot;I understand your time is valuable, and I truly appreciate your consideration of my request. If you have any questions or need more information, please feel free to reach out. I am happy to provide further details.&quot; + Environment.NewLine + Environment.NewLine + &#xA;&quot;Thank you in advance for your support, and I look forward to talking with you about this.&quot; + Environment.NewLine + Environment.NewLine + &#xA;&quot;Best regards,&quot; + Environment.NewLine + &#xA;&quot;Sayed Tabrez[k(Enter)]&quot;]">
+                                                          <sap:WorkflowViewStateService.ViewState>
+                                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                            </scg:Dictionary>
+                                                          </sap:WorkflowViewStateService.ViewState>
+                                                        </ui:MessageBox>
+                                                      </Sequence>
+                                                    </ui:CommentOut.Body>
+                                                    <sap:WorkflowViewStateService.ViewState>
+                                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                                                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                                                      </scg:Dictionary>
+                                                    </sap:WorkflowViewStateService.ViewState>
+                                                  </ui:CommentOut>
+                                                  <ui:Click AlterIfDisabled="{x:Null}" DelayBefore="{x:Null}" DelayMS="{x:Null}" SendWindowMessages="{x:Null}" SimulateClick="{x:Null}" ClickType="CLICK_SINGLE" DisplayName="Click 'BUTTON'" sap:VirtualizedContainerService.HintSize="724.8,139.2" sap2010:WorkflowViewState.IdRef="Click_2" KeyModifiers="None" MouseButton="BTN_LEFT">
+                                                    <ui:Click.CursorPosition>
+                                                      <ui:CursorPosition Position="Center">
+                                                        <ui:CursorPosition.OffsetX>
+                                                          <InArgument x:TypeArguments="x:Int32" />
+                                                        </ui:CursorPosition.OffsetX>
+                                                        <ui:CursorPosition.OffsetY>
+                                                          <InArgument x:TypeArguments="x:Int32" />
+                                                        </ui:CursorPosition.OffsetY>
+                                                      </ui:CursorPosition>
+                                                    </ui:Click.CursorPosition>
+                                                    <ui:Click.Target>
+                                                      <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="1e50c1ef-77a2-4b05-b41f-d52c8cebe495" InformativeScreenshot="32969a14b5a7418004f1dff40fef97f7" Selector="&lt;html app='chrome.exe' /&gt;&lt;webctrl tag='BUTTON' type='submit' visibleinnertext='Send' /&gt;">
+                                                        <ui:Target.TimeoutMS>
+                                                          <InArgument x:TypeArguments="x:Int32" />
+                                                        </ui:Target.TimeoutMS>
+                                                        <ui:Target.WaitForReady>
+                                                          <InArgument x:TypeArguments="ui:WaitForReady" />
+                                                        </ui:Target.WaitForReady>
+                                                      </ui:Target>
+                                                    </ui:Click.Target>
+                                                  </ui:Click>
+                                                  <ueab:WriteCellX AutoIncrementRow="True" Cell="[CurrentRow.ByField(&quot;Status&quot;)]" DisplayName="Write Cell" sap:VirtualizedContainerService.HintSize="724.8,192" sap2010:WorkflowViewState.IdRef="WriteCellX_1" Value="[&quot;Completed&quot;]" />
+                                                  <ueab:WriteCellX AutoIncrementRow="True" Cell="[CurrentRow.ByField(&quot;Date&quot;)]" DisplayName="Write Cell" sap:VirtualizedContainerService.HintSize="724.8,192" sap2010:WorkflowViewState.IdRef="WriteCellX_2" Value="[DateTime.Now.ToString(&quot;dd-MM-yyyy&quot;)]" />
+                                                  <Delay Duration="00:00:02" sap:VirtualizedContainerService.HintSize="724.8,122.4" sap2010:WorkflowViewState.IdRef="Delay_1" />
+                                                  <ui:AnchorBase AnchorPosition="Auto" DisplayName="Anchor Base" sap:VirtualizedContainerService.HintSize="724.8,272" sap2010:WorkflowViewState.IdRef="AnchorBase_1">
+                                                    <ui:AnchorBase.Action>
+                                                      <ActivityAction x:TypeArguments="ui:Anchor">
+                                                        <ActivityAction.Argument>
+                                                          <DelegateInArgument x:TypeArguments="ui:Anchor" Name="ContextAnchor" />
+                                                        </ActivityAction.Argument>
+                                                        <ui:ClickImage ContinueOnError="{x:Null}" DelayBefore="{x:Null}" DelayMS="{x:Null}" SendWindowMessages="{x:Null}" ClickType="CLICK_SINGLE" DisplayName="Click Image 'chrome.exe (8)'" sap:VirtualizedContainerService.HintSize="333.6,156" sap2010:WorkflowViewState.IdRef="ClickImage_2" KeyModifiers="None" MouseButton="BTN_LEFT">
+                                                          <ui:ClickImage.CursorPosition>
+                                                            <ui:CursorPosition Position="Center">
+                                                              <ui:CursorPosition.OffsetX>
+                                                                <InArgument x:TypeArguments="x:Int32" />
+                                                              </ui:CursorPosition.OffsetX>
+                                                              <ui:CursorPosition.OffsetY>
+                                                                <InArgument x:TypeArguments="x:Int32" />
+                                                              </ui:CursorPosition.OffsetY>
+                                                            </ui:CursorPosition>
+                                                          </ui:ClickImage.CursorPosition>
+                                                          <ui:ClickImage.Image>
+                                                            <ui:ImageTarget Image="{x:Null}" Accuracy="0.8" InitialScalingFactor="1.25" Profile="Basic" TargetImageBase64="iVBORw0KGgoAAAANSUhEUgAAACUAAAAgCAYAAACVU7GwAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAAEiSURBVFhH7ZXJCsIwFEX9DxcuuhfFVuv4LY4Vv04ccGhxq/7VkxuIhJq0z1SxSBYH2uSWd0hemkq15lHZcFJcnBQXJ8XFSXH5L6npfEmd3kg7p4LMeLbQzpmwkppFK7re7nQ8x+SHfW0GtLtDkUF2Mo+0GR1WUg0/pN3+IIodjidqdXovGYxJIWTxTTpjwnr7UARCUkwtCiHTHIdCja4Wl6uRltWtYh6FpEAQDugUJ0Jivdk+txVjWf2WRWEpgIaOk4uQAegljOmyHD4mJZu6FFIoLrdvs9sL8Pyz7TM1et7vIg9rqfQpwztnjoOVFGc1MKb+POvN4CVjwkoK9x6K5fWN2m9fv2YAxDgnDBfyO0KgUKN/CyfFxUlxcVJcSijl0QNT9dHSa/RIxwAAAABJRU5ErkJggg==" />
+                                                          </ui:ClickImage.Image>
+                                                          <ui:ClickImage.Target>
+                                                            <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Selector="{x:Null}" Id="0d58e82a-9072-4fdc-8e61-80c7bf4333a9">
+                                                              <ui:Target.TimeoutMS>
+                                                                <InArgument x:TypeArguments="x:Int32" />
+                                                              </ui:Target.TimeoutMS>
+                                                              <ui:Target.WaitForReady>
+                                                                <InArgument x:TypeArguments="ui:WaitForReady" />
+                                                              </ui:Target.WaitForReady>
+                                                            </ui:Target>
+                                                          </ui:ClickImage.Target>
+                                                        </ui:ClickImage>
+                                                      </ActivityAction>
+                                                    </ui:AnchorBase.Action>
+                                                    <ui:AnchorBase.AnchorProvider>
+                                                      <ui:WaitUiElementAppear FoundElement="{x:Null}" WaitActive="{x:Null}" WaitVisible="{x:Null}" DisplayName="Find Element 'BUTTON'" sap:VirtualizedContainerService.HintSize="333.6,107.2" sap2010:WorkflowViewState.IdRef="WaitUiElementAppear_1">
+                                                        <ui:WaitUiElementAppear.Target>
+                                                          <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="f5fd8e99-44c9-4069-b6e2-f99e382bd148" InformativeScreenshot="f7dd75af31b963faf50dddde0f131297" Selector="&lt;html app='chrome.exe' /&gt;&lt;webctrl tag='BUTTON' type='submit' visibleinnertext='Send' /&gt;">
+                                                            <ui:Target.TimeoutMS>
+                                                              <InArgument x:TypeArguments="x:Int32" />
+                                                            </ui:Target.TimeoutMS>
+                                                            <ui:Target.WaitForReady>
+                                                              <InArgument x:TypeArguments="ui:WaitForReady" />
+                                                            </ui:Target.WaitForReady>
+                                                          </ui:Target>
+                                                        </ui:WaitUiElementAppear.Target>
+                                                      </ui:WaitUiElementAppear>
+                                                    </ui:AnchorBase.AnchorProvider>
+                                                  </ui:AnchorBase>
+                                                </Sequence>
+                                              </If.Then>
+                                              <If.Else>
+                                                <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="758.4,89.6" sap2010:WorkflowViewState.IdRef="Sequence_9">
+                                                  <sap:WorkflowViewStateService.ViewState>
+                                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                    </scg:Dictionary>
+                                                  </sap:WorkflowViewStateService.ViewState>
+                                                </Sequence>
+                                              </If.Else>
+                                            </If>
+                                            <ui:BrowserScope Browser="{x:Null}" SearchScope="{x:Null}" TimeoutMS="{x:Null}" UiBrowser="{x:Null}" BrowserType="Chrome" DisplayName="Attach Browser 'chrome.exe (1)'" sap:VirtualizedContainerService.HintSize="760,339.2" sap2010:WorkflowViewState.IdRef="BrowserScope_2" InformativeScreenshot="f2385806ec7c8b890b07bc4f53a95f7f" Selector="&lt;html app='chrome.exe' /&gt;">
+                                              <ui:BrowserScope.Body>
+                                                <ActivityAction x:TypeArguments="x:Object">
+                                                  <ActivityAction.Argument>
+                                                    <DelegateInArgument x:TypeArguments="x:Object" Name="ContextTarget" />
+                                                  </ActivityAction.Argument>
+                                                  <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="416,168.8" sap2010:WorkflowViewState.IdRef="Sequence_10">
+                                                    <sap:WorkflowViewStateService.ViewState>
+                                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                      </scg:Dictionary>
+                                                    </sap:WorkflowViewStateService.ViewState>
+                                                    <ui:NavigateTo Browser="{x:Null}" DisplayName="Navigate To" sap:VirtualizedContainerService.HintSize="382.4,108.8" sap2010:WorkflowViewState.IdRef="NavigateTo_1" Url="https://www.linkedin.com/mynetwork/network-manager/people-follow/followers/" />
+                                                  </Sequence>
+                                                </ActivityAction>
+                                              </ui:BrowserScope.Body>
+                                            </ui:BrowserScope>
+                                          </Sequence>
+                                        </Sequence>
+                                      </If.Then>
+                                      <If.Else>
+                                        <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="416,89.6" sap2010:WorkflowViewState.IdRef="Sequence_13">
+                                          <sap:WorkflowViewStateService.ViewState>
+                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                            </scg:Dictionary>
+                                          </sap:WorkflowViewStateService.ViewState>
+                                        </Sequence>
+                                      </If.Else>
+                                    </If>
+                                  </Sequence>
+                                </ActivityAction>
+                              </ueab:ExcelForEachRowX.Body>
+                            </ueab:ExcelForEachRowX>
+                          </Sequence>
+                        </ActivityAction>
+                      </ueab:ExcelApplicationCard.Body>
+                    </ueab:ExcelApplicationCard>
+                  </Sequence>
+                </ActivityAction>
+              </ueab:ExcelProcessScopeX.Body>
+            </ueab:ExcelProcessScopeX>
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="-9, -9, 1938, 1038" BrowserType="Chrome" ContentHash="RE0cEuehc06UdSOX00XH-w" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAALiSURBVFhH7VfNaxNBFN/UGJMUvdSi0Kog1YvgwYtHwZPnFj0oCFbT5GCUVmwFxYKotQdvKqJ/QRUUNRTEotmVpk1bY1H8uNh8WGtpU6utkkQ3ec5vshO3aTcNslty6IMfmX3zPn4zbzLDkypCXB4ZqHJ7lFp3i1JvMWrcPsXm9ipacm9QcpzstblalCY2GWH4bDHCDE1r/M9sTl9QktgHUKNN0AoBC8VuFwhga8CuYOTyKLTuhMyBsX7OBCAXci5NAAm3tIXo0M13HNvODJhNwpgAEm1lCXvCU/Qrk2VQqWdoihEylYQxAWz5Qbbqn2mVhGAMHeZgYwIqmEC+/qIEKi8DSoCyrEgJACTCwcOqARzIcpKzu4TblWFbmgBgPy5T1bEgx1o2RnDoUQZ8C4iE0K/3vaRNp/qp1t9fsNXH1MGYAIIhyLn7Y3Q1EOfAGDoEPHD9DXUFEnTlSZw6H8Zo94Vh2nw6RIdvv6e7wQl6+naGAqNJusb89l56RdWLk5cm4GQEdnSEafxbWjuCxMfQ2ZuDPLGQ+ZRKFx9E6VFkmp8XveQYotMpOnrnA1V7LSLwW83R5I8M5ZDNQOLJFO3rek3OheUwh4AQNZujxEyaIrH5PCFNL+TW8y+0gZ0PxNdgHoHMnyzd6BunPZ0jVN86QPu7R2lobE6bzctIdK74JjWPQPDjLNW1hsjBthgJ8M84wg4k7g8h8WSaGtoHeWzk0HKZQ6C7N7Hg7+b0yLTr/DB9/Z7RLP75W0Lg8uMYXzV8hX9D+9L+K0bAyH+VwCqBsglsPzvIL4+J2TQHxtDZm2XquPeJ33YIil98O4oIGPmXRQDAswoHsAYwhg5PMl6+nZoev3glxVO9nL/OpjQBAGz1EHrcdnp9cXIBvQ1QNL+IAJoENAvFhlYBTRCaIUlCe2T397HWTG7UJsDOSrCFyo32thc2l0/O94dMAbDmVAYrbM3/om5ZeOSNaITREFeASNJf503cP1oKQCkAAAAASUVORK5CYII=" InformativeScreenshot="647bb13c10ac036d87c520cd69e9e108.jpg" Reference="3hd70ayK2kaPfm5Ibq3RCQ/fG1Iq5cbVU2RonXdUYpLfQ" Selector="&lt;html app='chrome.exe' title='Manage Follows | LinkedIn' /&gt;" Title="Manage Follows | LinkedIn" Url="https://www.linkedin.com/mynetwork/network-manager/people-follow/followers/" />
+      </uix:NApplicationCard.TargetApp>
+    </uix:NApplicationCard>
+  </Sequence>
+</Activity>

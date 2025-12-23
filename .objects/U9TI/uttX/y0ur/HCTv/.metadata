@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Messaging",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "HCTvWE_QlkiZoPq4zaifbQ",
+  "Reference": "3hd70ayK2kaPfm5Ibq3RCQ/HCTvWE_QlkiZoPq4zaifbQ",
+  "ParentRef": "3hd70ayK2kaPfm5Ibq3RCQ/y0urzVMWh0CyOAVGJveWVg",
+  "Created": "2024-11-13T06:51:36.6001015Z",
+  "Updated": "2024-11-13T06:51:36.6001015Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

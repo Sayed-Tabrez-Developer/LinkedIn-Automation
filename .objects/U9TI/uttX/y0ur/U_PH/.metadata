@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Yash Saraf",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "U_PHA6JehU6l04kxmHTSGw",
+  "Reference": "3hd70ayK2kaPfm5Ibq3RCQ/U_PHA6JehU6l04kxmHTSGw",
+  "ParentRef": "3hd70ayK2kaPfm5Ibq3RCQ/y0urzVMWh0CyOAVGJveWVg",
+  "Created": "2024-11-13T06:51:37.8709653Z",
+  "Updated": "2024-11-13T06:51:37.8709653Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

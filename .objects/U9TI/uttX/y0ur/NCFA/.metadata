@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Messaging You",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "NCFAxG-4VU2pFeFQfweVXg",
+  "Reference": "3hd70ayK2kaPfm5Ibq3RCQ/NCFAxG-4VU2pFeFQfweVXg",
+  "ParentRef": "3hd70ayK2kaPfm5Ibq3RCQ/y0urzVMWh0CyOAVGJveWVg",
+  "Created": "2024-11-13T06:51:38.7189848Z",
+  "Updated": "2024-11-13T06:51:38.7189848Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

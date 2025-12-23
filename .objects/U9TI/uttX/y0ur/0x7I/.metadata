@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Ad Options",
+  "Type": "Element",
+  "TaxonomyType": "Icon",
+  "Id": "0x7IQcznJkKCQNucYl4Aow",
+  "Reference": "3hd70ayK2kaPfm5Ibq3RCQ/0x7IQcznJkKCQNucYl4Aow",
+  "ParentRef": "3hd70ayK2kaPfm5Ibq3RCQ/y0urzVMWh0CyOAVGJveWVg",
+  "Created": "2024-11-13T06:51:37.2048835Z",
+  "Updated": "2024-11-13T06:51:37.2048835Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

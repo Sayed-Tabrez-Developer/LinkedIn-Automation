@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Rizwan Farooz",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "pFMhVbDMsEuIClCESk6wKg",
+  "Reference": "3hd70ayK2kaPfm5Ibq3RCQ/pFMhVbDMsEuIClCESk6wKg",
+  "ParentRef": "3hd70ayK2kaPfm5Ibq3RCQ/y0urzVMWh0CyOAVGJveWVg",
+  "Created": "2024-11-13T06:51:40.0589723Z",
+  "Updated": "2024-11-13T06:51:40.0589723Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Status is offline (3)",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "mVO9IitGakiMNFGOysq2dw",
+  "Reference": "3hd70ayK2kaPfm5Ibq3RCQ/mVO9IitGakiMNFGOysq2dw",
+  "ParentRef": "3hd70ayK2kaPfm5Ibq3RCQ/y0urzVMWh0CyOAVGJveWVg",
+  "Created": "2024-11-13T06:51:39.9132598Z",
+  "Updated": "2024-11-13T06:51:39.9132598Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

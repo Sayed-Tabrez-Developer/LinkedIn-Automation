@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Business Services",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "oGD0L3tkqUqBCeNSfNJK5w",
+  "Reference": "3hd70ayK2kaPfm5Ibq3RCQ/oGD0L3tkqUqBCeNSfNJK5w",
+  "ParentRef": "3hd70ayK2kaPfm5Ibq3RCQ/y0urzVMWh0CyOAVGJveWVg",
+  "Created": "2024-11-13T06:51:38.0515856Z",
+  "Updated": "2024-11-13T06:51:38.0515856Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

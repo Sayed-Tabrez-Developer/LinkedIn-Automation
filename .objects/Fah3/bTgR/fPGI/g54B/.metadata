@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Click 'Send'",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "g54BJL9VM0W2AEYQda_78Q",
+  "Reference": "3hd70ayK2kaPfm5Ibq3RCQ/g54BJL9VM0W2AEYQda_78Q",
+  "ParentRef": "3hd70ayK2kaPfm5Ibq3RCQ/fPGI5gIbTkKXGbxWy4rIVw",
+  "Created": "2024-11-13T09:38:56.3888137Z",
+  "Updated": "2024-11-13T09:38:56.3888137Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

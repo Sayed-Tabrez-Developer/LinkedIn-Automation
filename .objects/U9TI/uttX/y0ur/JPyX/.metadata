@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Uday Arikatla",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "JPyXTd2YvkSHhJJMtDasvg",
+  "Reference": "3hd70ayK2kaPfm5Ibq3RCQ/JPyXTd2YvkSHhJJMtDasvg",
+  "ParentRef": "3hd70ayK2kaPfm5Ibq3RCQ/y0urzVMWh0CyOAVGJveWVg",
+  "Created": "2024-11-13T06:51:39.3999777Z",
+  "Updated": "2024-11-13T06:51:39.3999777Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

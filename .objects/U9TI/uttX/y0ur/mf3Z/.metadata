@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Help Center",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "mf3Z0V6UEk61Kkr_10-rFA",
+  "Reference": "3hd70ayK2kaPfm5Ibq3RCQ/mf3Z0V6UEk61Kkr_10-rFA",
+  "ParentRef": "3hd70ayK2kaPfm5Ibq3RCQ/y0urzVMWh0CyOAVGJveWVg",
+  "Created": "2024-11-13T06:51:37.7451137Z",
+  "Updated": "2024-11-13T06:51:37.7451137Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

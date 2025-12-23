@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Status is reachable",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "Cgci115UQku2BKb_qx-Z5Q",
+  "Reference": "3hd70ayK2kaPfm5Ibq3RCQ/Cgci115UQku2BKb_qx-Z5Q",
+  "ParentRef": "3hd70ayK2kaPfm5Ibq3RCQ/y0urzVMWh0CyOAVGJveWVg",
+  "Created": "2024-11-13T06:51:37.4067172Z",
+  "Updated": "2024-11-13T06:51:37.4067172Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

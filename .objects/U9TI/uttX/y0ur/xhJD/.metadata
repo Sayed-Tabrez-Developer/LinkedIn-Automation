@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Following",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "xhJDa77qWEGduKwe7FazdA",
+  "Reference": "3hd70ayK2kaPfm5Ibq3RCQ/xhJDa77qWEGduKwe7FazdA",
+  "ParentRef": "3hd70ayK2kaPfm5Ibq3RCQ/y0urzVMWh0CyOAVGJveWVg",
+  "Created": "2024-11-13T06:51:37.2341712Z",
+  "Updated": "2024-11-13T06:51:37.2341712Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

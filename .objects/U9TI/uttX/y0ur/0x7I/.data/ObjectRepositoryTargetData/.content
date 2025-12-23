@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="OhD7SaiewkWboUSQl1b33g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="1629, 335, 20, 20" DesignTimeScaleFactor="1.25" ElementType="Icon" FullSelectorArgument="&lt;webctrl src='about:blank' tag='IFRAME' /&gt;&lt;webctrl tag='svg' /&gt;" FuzzySelectorArgument="&lt;webctrl src='about:blank' tag='IFRAME' /&gt;&lt;webctrl tag='svg' type='' class='' aaname='' check:text='Ad Options' /&gt;" Guid="72fa904d-5faa-4290-b186-fb67ed38ed9d" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAADbSURBVEhLY5BVUvtPSzxqAUE8agFBPGoBQYxhQUBw+P9FS5b9b2hu/a+hYwAXt7Rz/D956nQwBrFh4pq6hmC1ID3+wWFwcRhGsUBRTev/jZu3/r98+QqMyyqr4XKr1qyFi69cvQYuXl5VAxe/fuPmfwVVTbgcCGNY8PDRI7iG2oYmuNyGTZvh4iA2TBykBiZ+9959sBkwORDGCCKQi65dv/F/y9bt/82s7ODiIRHR/0+eOv3/2ImTYDZMHKQGpPbK1WtgvTBxGKZ/JFMbj1pAEI9aQBAPdQvU/gMA6SFqn8SSjPYAAAAASUVORK5CYII=" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Manage Follows | LinkedIn' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="93258e93b61ee5ec2527efb3b4beb556.png" xmlns="">07YnlNn9vS0KrXTryp-DrDg</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

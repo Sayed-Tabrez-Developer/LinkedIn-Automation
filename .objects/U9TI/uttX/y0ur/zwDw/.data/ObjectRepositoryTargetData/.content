@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="PauZ6h3qYEOXmIHeSNMgew" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="056d7bd2-eb89-403b-9886-1289f916fe23" CvElementArea="1773, 987, 29, 22" CvType="Icon" DesignTimeRectangle="1778, 988, 20, 20" DesignTimeScaleFactor="1.25" ElementType="Icon" FullSelectorArgument="&lt;webctrl aria-label='Open messenger dropdown menu' aria-role='img' tag='svg' /&gt;" FuzzySelectorArgument="&lt;webctrl aria-label='Open messenger dropdown menu' aria-role='img' tag='svg' type='' class='' aaname='           ' /&gt;" Guid="a486770a-ddf1-4fbd-bd01-95f3a4081265" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAEnQAABJ0Ad5mH3gAAADYSURBVEhLY5CWV/5PSzxqAUE8agFBPGoBQUx/C1w9fP539fT9zyss/q+ioQMXNza3+l/X2AzGRmaWcHGQGpBakB4Xd2+4OAyjWCCvrPZ/+85d/48dPwHGqRnZcLmJk6fCxSdMmgIXT8vMhouD9MoqqsLlQBjDggMHD8E1ZOcVwuWmzZgFFwexYeIgNTDxvfv2g82AyYEwRhCBXLR9x87/M2fP/W9gbA4X9/QN+L96zbr/K1evAbNh4iA1ILVbt20H64WJwzD9I5naeNQCgnjUAoKYxhYo/wcA8otM8HFPBlAAAAAASUVORK5CYII=" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Manage Follows | LinkedIn' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="462b2490dfcf8ea80f741895b9dfd0a8.png" xmlns="">06hm6qWsUQE-iL8Fa9Tr8dw</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Compose message",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "mGoTrA74NkKxmGyb8jCBwQ",
+  "Reference": "3hd70ayK2kaPfm5Ibq3RCQ/mGoTrA74NkKxmGyb8jCBwQ",
+  "ParentRef": "3hd70ayK2kaPfm5Ibq3RCQ/y0urzVMWh0CyOAVGJveWVg",
+  "Created": "2024-11-13T06:51:38.8852449Z",
+  "Updated": "2024-11-13T06:51:38.8852449Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Try Premium now",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "4hJL7fh-4kOogBXOYWD0SA",
+  "Reference": "3hd70ayK2kaPfm5Ibq3RCQ/4hJL7fh-4kOogBXOYWD0SA",
+  "ParentRef": "3hd70ayK2kaPfm5Ibq3RCQ/y0urzVMWh0CyOAVGJveWVg",
+  "Created": "2024-11-13T06:51:36.7228347Z",
+  "Updated": "2024-11-13T06:51:36.7228347Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

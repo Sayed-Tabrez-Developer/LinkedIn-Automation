@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Manage Follows  LinkedIn",
+  "Type": "Screen",
+  "Id": "fG1Iq5cbVU2RonXdUYpLfQ",
+  "Reference": "3hd70ayK2kaPfm5Ibq3RCQ/fG1Iq5cbVU2RonXdUYpLfQ",
+  "ParentRef": "3hd70ayK2kaPfm5Ibq3RCQ/bTgRv2tf0kOK0ZYypEPlNA",
+  "Created": "2024-11-13T06:50:01.4249527Z",
+  "Updated": "2024-11-13T06:50:01.4249527Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

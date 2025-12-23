@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Ad Choices",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "0WWQQHV8_Ue-R7DNUTV9yg",
+  "Reference": "3hd70ayK2kaPfm5Ibq3RCQ/0WWQQHV8_Ue-R7DNUTV9yg",
+  "ParentRef": "3hd70ayK2kaPfm5Ibq3RCQ/y0urzVMWh0CyOAVGJveWVg",
+  "Created": "2024-11-13T06:51:37.8262494Z",
+  "Updated": "2024-11-13T06:51:37.8262494Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "More",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "TMRJ65esoUu2KzZ7mFNDaw",
+  "Reference": "3hd70ayK2kaPfm5Ibq3RCQ/TMRJ65esoUu2KzZ7mFNDaw",
+  "ParentRef": "3hd70ayK2kaPfm5Ibq3RCQ/y0urzVMWh0CyOAVGJveWVg",
+  "Created": "2024-11-13T06:51:38.1228005Z",
+  "Updated": "2024-11-13T06:51:38.1228005Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
